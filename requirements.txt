@@ -1,0 +1,12 @@
+# clipmgr system requirements (Ubuntu / Debian)
+# These are apt packages, NOT pip packages, so install them with:
+#
+#   sudo apt install $(grep -v '^#' requirements.txt | tr '\n' ' ')
+#
+# or simply:  sudo apt install python3-gi gir1.2-gtk-3.0 xclip
+#
+# Python itself needs nothing else: sqlite3, subprocess and fcntl are built in.
+
+python3-gi
+gir1.2-gtk-3.0
+xclip
